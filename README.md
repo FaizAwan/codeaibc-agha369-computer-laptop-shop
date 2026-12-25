@@ -1,2 +1,5 @@
-# codeaibc-agha369-computer-laptop-shop
-computer-laptop-shop by Muhammad Masna
+# computer-laptop-shop
+
+Built by **Muhammad Masna** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/agha369/computer-laptop-shop/
